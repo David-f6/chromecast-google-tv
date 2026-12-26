@@ -1,0 +1,17 @@
+# Compilation
+build/
+*.apk
+*.idsig
+
+# Clés de signature : ne jamais les publier
+*.jks
+*.keystore
+
+# Sauvegardes de l'appareil : elles contiennent des identifiants
+sauvegarde/
+getprop.txt
+settings-*.txt
+packages*.txt
+
+# Dépôt tiers cloné pour compiler l'accueil
+cleanyourtv/
