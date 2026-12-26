@@ -8,6 +8,16 @@ Configuration appliquée à une Chromecast HD (Android TV 14, build UTTA.260813.
 
 La méthode vient de [CleanYourTV](https://github.com/Gathin23/cleanyourtv) (licence MIT), présentée dans [cet article d'IT-Connect](https://www.it-connect.fr/cleanyourtv-nettoyer-box-android-tv/).
 
+## Aperçu
+
+L'accueil au démarrage :
+
+![Accueil avec la rangée principale de cinq applications](captures/accueil.png)
+
+La grille d'applications, plus bas :
+
+![Grille des applications sous la rangée principale](captures/grille.png)
+
 ## Contenu
 
 | Dossier | Rôle |
